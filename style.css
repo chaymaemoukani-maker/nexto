@@ -1,0 +1,231 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    color: #1a1a1a;
+    line-height: 1.6;
+}
+
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+
+}
+
+
+.header {
+    background: #FFFFFF;
+    color: black;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  margin: 0;
+}
+.menu ul{
+display:flex;
+gap: 25px;
+list-style: none;
+margin: 0;
+padding: 0;
+}
+.logo{
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: rgb(9, 9, 9);
+    font-family: 'cairo', sans-serif;
+}
+.menu a {
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+}
+
+
+
+.hero {
+  background: #f2f2f2;
+  padding: 100px 0;
+}
+
+.hero-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.hero-text {
+  flex: 1;
+}
+
+.hero-text h1 {
+  font-size: 30px;
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1.2;
+}
+.step h3 {
+  color: red;
+}
+.hero-buttons {
+  margin-top: 30px;
+  display: flex;
+  gap: 20px;
+}
+
+.hero-image {
+  flex: 1;
+  text-align: center;
+  position: relative;
+}
+.ticket-box {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  background: black;
+  color: white;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.hero-image img {
+    max-width: 100%;
+  border-radius: 20px;
+}
+
+/* Buttons */
+.btn-primary1 {
+  background: rgb(246, 4, 4);
+  color: white;
+  padding: 12px 25px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+.btn-primary1:hover {
+  background: rgb(200, 0, 0); 
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+.btn-secondary {
+  background: rgb(11, 11, 11);
+  color: rgb(250, 249, 249);
+  padding: 12px 25px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+  
+}
+
+.btn-secondary:hover {
+  background: #333;        
+  transform: translateY(-2px); 
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2); 
+}
+.btn-primary2 {
+  background: #f5f3f3;
+  color: black;
+  padding: 12px 25px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+  display: inline-block;
+}
+
+.btn-primary2:hover {
+  background: black;       
+  color: white;            
+  transform: scale(1.05);  
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3); 
+}
+.menu a.btn-start {
+  background: black;
+  color: white;
+  width: 100px;
+  height: 30px;
+  font-weight: bold;
+  text-decoration: none;
+  display: inline-block;
+  transition: all 0.3s ease;
+  text-align: center;
+}
+.menu a.btn-start:hover {
+  background: #333;        
+  transform: translateY(-2px); 
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2); 
+}
+
+.section {
+    padding: 80px 0;
+    text-align: left;
+}
+
+.bg-light {
+    background: #f9f9f9;
+}
+
+.section-title {
+    margin-bottom: 40px;
+    font-size: 2rem;
+}
+
+   .grid-3 {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+}
+
+
+.card, .step {
+    padding: 25px;
+    border: 1px solid #eee;
+}
+.icone {
+  width: 40px;
+}
+
+
+.cta {
+    background: black;
+    color: white;
+    padding: 80px 0;
+    text-align: center;
+}
+
+.cta .btn-primary {
+    margin-top: 20px;
+}
+
+
+.footer {
+    background: #f9f7f7;
+    color: rgb(8, 8, 8);
+    padding: 50px 0;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.footer-right {
+  display: flex;
+  gap: 40px;
+}
